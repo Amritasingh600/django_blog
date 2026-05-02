@@ -1,0 +1,96 @@
+:root{
+  --pastel-bg: #f8f6ff; /* very light lavender */
+  --pastel-card: #ffffff;
+  --pastel-muted: #6b6b7a;
+  --pastel-primary: #a3d9ff; /* pale blue */
+  --pastel-accent: #ffd6e0; /* pale pink */
+  --pastel-button: #816982; /* pale purple */
+  --pastel-border: #efe7ff;
+  --pastel-footer: #f0f7f5; /* light mint */
+  --text-dark: #273040;
+}
+
+/* Page background */
+body{
+  background: linear-gradient(180deg, var(--pastel-bg) 0%, #fffaf8 100%);
+  color: var(--text-dark);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Navbar pastel style */
+.navbar-pastel{
+  background: linear-gradient(90deg, #fef3ff 0%, #f0faff 100%);
+  border-bottom: 1px solid var(--pastel-border);
+}
+.navbar-pastel .navbar-brand{
+  color: var(--text-dark);
+}
+.navbar-pastel .nav-link{
+  color: #55606f;
+}
+.navbar-pastel .btn, .navbar-pastel .btn-outline-light {
+  border-radius: .5rem;
+}
+.navbar-pastel .btn-outline-light{
+  color:#000 !important;
+  border-color:#dcd3ff;
+}
+.navbar-toggler{border-color:transparent}
+.navbar-toggler-icon{background-image:none}
+.navbar-toggler .bi{color:var(--text-dark)}
+
+/* Cards */
+.card{
+  background: var(--pastel-card);
+  border: 1px solid var(--pastel-border);
+  border-radius: .75rem;
+}
+.card .card-footer{background:transparent;border-top:none}
+
+/* Buttons: override .btn-dark to match pastel look */
+.btn-dark{
+  background: var(--pastel-button) !important;
+  color: #1f2130 !important;
+  border: 1px solid #5a2dcb !important;
+  box-shadow: 0 4px 12px rgba(165,140,255,0.08);
+}
+.btn-dark:hover{filter:brightness(.98)}
+.btn-outline-secondary{
+  color: var(--text-dark);
+  border-color: #401ab3;
+}
+
+/* Ensure high contrast for wide/full buttons (login) */
+.btn-dark.w-100,
+.btn-dark.btn-block{color:#000 !important}
+
+/* Links */
+a{color:#6aa0ff}
+a:hover{color:#4a8be0}
+
+/* Alerts subtle pastel */
+.alert{background:linear-gradient(90deg,#fff8f9,#f7fffe);border:1px solid var(--pastel-border);color:var(--text-dark)}
+
+/* Footer */
+.footer-pastel{
+  background: var(--pastel-footer);
+  color: #4b5563;
+  border-top: 1px solid var(--pastel-border);
+}
+
+/* Cards shadow */
+.shadow-sm{box-shadow:0 6px 18px rgba(16,24,40,0.04)!important}
+
+/* Form controls softened */
+.form-control{border-radius:.5rem;border:1px solid #ece7ff}
+.form-control:focus{box-shadow:0 0 0 .15rem rgba(163,217,255,0.25);border-color:var(--pastel-primary)}
+
+/* Utility tweaks */
+.fw-bold{color:var(--text-dark)}
+.text-muted{color:var(--pastel-muted)!important}
+
+/* Responsive image rounding */
+.card-img-top, .img-fluid{border-top-left-radius:.75rem;border-top-right-radius:.75rem}
+
+/* Small badge look for pagination active */
+.page-item.active .page-link{background:#f1eaff;border-color:var(--pastel-border);color:var(--text-dark)}
